@@ -1,0 +1,130 @@
+{
+    "version": "1.0.0000.0+0",
+    "parameters": [
+        {
+            "forwardTransMatrix": [
+                {
+                    "matrixValue": 61.27909925013857
+                },
+                {
+                    "matrixValue": 1.7819647188195096
+                },
+                {
+                    "matrixValue": 71.9917103235974
+                },
+                {
+                    "matrixValue": 0.025899827379611826
+                },
+                {
+                    "matrixValue": 62.447496564851039
+                },
+                {
+                    "matrixValue": 79.56289882708916
+                },
+                {
+                    "matrixValue": 0.00008934836309459508
+                },
+                {
+                    "matrixValue": 0.001387873556238946
+                }
+            ]
+        },
+        {
+            "backwardTransMatrix": [
+                {
+                    "matrixValue": 0.016290118397591304
+                },
+                {
+                    "matrixValue": -0.00043955837578407757
+                },
+                {
+                    "matrixValue": -1.1377809462353897
+                },
+                {
+                    "matrixValue": -0.0000049105260137782179
+                },
+                {
+                    "matrixValue": 0.016011964394451084
+                },
+                {
+                    "matrixValue": -1.2736047859723452
+                },
+                {
+                    "matrixValue": -0.0000014486802242401848
+                },
+                {
+                    "matrixValue": -0.000022183308145137379
+                }
+            ]
+        },
+        {
+            "forwardLensParam": [
+                {
+                    "lensParamValue": 0.0018891525043244274
+                },
+                {
+                    "lensParamValue": -0.001347845843464867
+                },
+                {
+                    "lensParamValue": 0.0
+                },
+                {
+                    "lensParamValue": 0.0
+                }
+            ]
+        },
+        {
+            "backwardLensParam": [
+                {
+                    "lensParamValue": -0.001886692526946805
+                },
+                {
+                    "lensParamValue": 0.001344799902960832
+                },
+                {
+                    "lensParamValue": 0.0
+                },
+                {
+                    "lensParamValue": 0.0
+                }
+            ]
+        },
+        {
+            "centerX": 1305.9740090315725,
+            "centerY": 1035.0388015940449
+        },
+        {
+            "limitPosition": [
+                {
+                    "X": -3.994617927500368,
+                    "Y": -3.788365754095926
+                },
+                {
+                    "X": 2546.585432443281,
+                    "Y": -3.489636761585267
+                },
+                {
+                    "X": 2546.0428278399465,
+                    "Y": 1906.0294154360009
+                },
+                {
+                    "X": -3.343247357801983,
+                    "Y": 1906.2279240739923
+                }
+            ]
+        },
+        {
+            "lensType": 2,
+            "status": "Success",
+            "width": 2544,
+            "height": 1904,
+            "row": 9,
+            "col": 11,
+            "validNumber": 1569,
+            "averageError": 0.0749113667636234,
+            "maxError": 0.2547634575271078,
+            "lensTypeBackup": 4,
+            "distortionCorrection": "LensAndAngledCamera"
+        }
+    ]
+}

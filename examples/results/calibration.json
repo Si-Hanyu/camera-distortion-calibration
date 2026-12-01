@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "software_version": "1.0.0",
+  "model": "pixel-coordinate-polynomial",
+  "distortion_mode": "radial",
+  "coordinate_system": {
+    "origin": "top-left",
+    "x": "right",
+    "y": "down",
+    "units": "pixel",
+    "grid_spacing": 1.0,
+    "coefficient_units": {
+      "k1": "pixel^-2",
+      "k2": "pixel^-4",
+      "p1": "pixel^-1",
+      "p2": "pixel^-1"
+    }
+  },
+  "image_size": {
+    "width": 640,
+    "height": 480
+  },
+  "physical_grid_size_mm": 3.0,
+  "distortion_coefficient_names": [
+    "k1",
+    "k2"
+  ],
+  "distortion_coefficients": [
+    -1.0000006092876168e-07,
+    1.0000077813525697e-13
+  ],
+  "principal_point": [
+    319.99945697530273,
+    240.00039510623765
+  ],
+  "avg_reprojection_error_px": 2.448890491353496e-07,
+  "max_reprojection_error_px": 6.618926675106475e-07,
+  "status": "Success",
+  "pixel_per_mm": 8.928810852444466,
+  "homography": [
+    [
+      26.771473227697683,
+      -0.8950554077107207,
+      57.47771933257576
+    ],
+    [
+      0.8950554609786309,
+      26.771475698114035,
+      57.006300324727086
+    ],
+    [
+      -4.8297380632275164e-09,
+      3.837300311601577e-09,
+      1.0
+    ]
+  ],
+  "homography_mapping": "normalized-grid-to-lens-undistorted-reference-image-pixels",
+  "valid_pattern_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "reference_pattern_index": 0,
+  "source_images": [],
+  "patterns": [
+    {
+      "grid_shape": [
+        5,
+        7
+      ],
+      "point_count": 35,
+      "point_ids": null
+    },
+    {
+      "grid_shape": [
+        5,
+        7
+      ],
+      "point_count": 35,
+      "point_ids": null
+    },
+    {
+      "grid_shape": [
+        5,
+        7
+      ],
+      "point_count": 35,
+      "point_ids": null
+    },
+    {
+      "grid_shape": [
+        5,
+        7
+      ],
+      "point_count": 35,
+      "point_ids": null
+    },
+    {
+      "grid_shape": [
+        5,
+        7
+      ],
+      "point_count": 35,
+      "point_ids": null
+    }
+  ]
+}
